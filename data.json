@@ -1,0 +1,217 @@
+{
+    "teams": {
+        "Axis Gaming": {
+            "nombre": "Axis Gaming",
+            "logo": "https://imgur.com/a/1FU9DOj",
+            "capitan_id": 1252039127268855822,
+            "jugadores": [
+                1252039127268855822,
+                780508477935190076,
+                568759293654990848
+            ],
+            "role_id": 1440662783627755585,
+            "text_channel_id": 1440662789587734600,
+            "voice_channel_id": 1440662790842089473,
+            "puntos": 3,
+            "partidos_jugados": 1,
+            "partidos_ganados": 1,
+            "partidos_perdidos": 0
+        },
+        "Tete": {
+            "nombre": "Tete",
+            "logo": "L",
+            "capitan_id": 1440660353011683339,
+            "jugadores": [
+                1440660353011683339,
+                917116868945379338,
+                302050872383242240
+            ],
+            "role_id": 1440662950439424001,
+            "text_channel_id": 1440662954503835709,
+            "voice_channel_id": 1440662955690692608,
+            "puntos": 0,
+            "partidos_jugados": 1,
+            "partidos_ganados": 0,
+            "partidos_perdidos": 1
+        },
+        "Axis Gaming 2": {
+            "nombre": "Axis Gaming 2",
+            "logo": "https://imgur.com/a/1FU9DOj",
+            "capitan_id": 1440660353011683339,
+            "jugadores": [
+                1440660353011683339,
+                917116868945379338,
+                1318640532313997475
+            ],
+            "role_id": 1440663033948147742,
+            "text_channel_id": 1440663037286551612,
+            "voice_channel_id": 1440663038133932052,
+            "puntos": 0,
+            "partidos_jugados": 0,
+            "partidos_ganados": 0,
+            "partidos_perdidos": 0
+        },
+        "wwww": {
+            "team_id": "AX0001",
+            "nombre": "wwww",
+            "logo": "https://imgur.com/a/1FU9DOj",
+            "capitan_id": 1410937030359384085,
+            "jugadores": [
+                1410937030359384085
+            ],
+            "role_id": 1440665927707529286,
+            "text_channel_id": 1440665929632710747,
+            "voice_channel_id": 1440665930488352778,
+            "puntos": 0,
+            "partidos_jugados": 0,
+            "partidos_ganados": 0,
+            "partidos_perdidos": 0
+        }
+    },
+    "matches": {
+        "1": {
+            "id": 1,
+            "team_a": "Axis Gaming",
+            "team_b": "Tete",
+            "fecha": "2025-11-20 18:00",
+            "estado": "Finalizado",
+            "maps": [
+                {
+                    "mode": "Bounty",
+                    "map": "Hideout"
+                },
+                {
+                    "mode": "Hot Zone",
+                    "map": "Parallel Plays"
+                },
+                {
+                    "mode": "Brawl Ball",
+                    "map": "Center Stage"
+                }
+            ],
+            "resultado": "Axis Gaming gana",
+            "ganador": "Axis Gaming",
+            "channel_id": 1440663230279319603
+        },
+        "2": {
+            "id": 2,
+            "team_a": "Axis Gaming",
+            "team_b": "Axis Gaming 2",
+            "fecha": "Por definir",
+            "estado": "Pendiente",
+            "maps": [
+                {
+                    "mode": "Bounty",
+                    "map": "Snake Prairie"
+                },
+                {
+                    "mode": "Hot Zone",
+                    "map": "Open Business"
+                },
+                {
+                    "mode": "Gem Grab",
+                    "map": "Undermine"
+                }
+            ],
+            "resultado": null,
+            "ganador": null
+        },
+        "3": {
+            "id": 3,
+            "team_a": "Tete",
+            "team_b": "Axis Gaming 2",
+            "fecha": "Por definir",
+            "estado": "Pendiente",
+            "maps": [
+                {
+                    "mode": "Hot Zone",
+                    "map": "Parallel Plays"
+                },
+                {
+                    "mode": "Heist",
+                    "map": "Kaboom Canyon"
+                },
+                {
+                    "mode": "Brawl Ball",
+                    "map": "Center Stage"
+                }
+            ],
+            "resultado": null,
+            "ganador": null
+        },
+        "4": {
+            "id": 4,
+            "team_a": "Axis Gaming",
+            "team_b": "Tete",
+            "fecha": "Por definir",
+            "estado": "Pendiente",
+            "maps": [
+                {
+                    "mode": "Knockout",
+                    "map": "New Horizons"
+                },
+                {
+                    "mode": "Heist",
+                    "map": "Bridge Too Far"
+                },
+                {
+                    "mode": "Bounty",
+                    "map": "Snake Prairie"
+                }
+            ],
+            "resultado": null,
+            "ganador": null
+        },
+        "5": {
+            "id": 5,
+            "team_a": "Axis Gaming",
+            "team_b": "Axis Gaming 2",
+            "fecha": "Por definir",
+            "estado": "Pendiente",
+            "maps": [
+                {
+                    "mode": "Hot Zone",
+                    "map": "Dueling Beetles"
+                },
+                {
+                    "mode": "Bounty",
+                    "map": "Snake Prairie"
+                },
+                {
+                    "mode": "Gem Grab",
+                    "map": "Hard Rock Mine"
+                }
+            ],
+            "resultado": null,
+            "ganador": null
+        },
+        "6": {
+            "id": 6,
+            "team_a": "Tete",
+            "team_b": "Axis Gaming 2",
+            "fecha": "Por definir",
+            "estado": "Pendiente",
+            "maps": [
+                {
+                    "mode": "Hot Zone",
+                    "map": "Parallel Plays"
+                },
+                {
+                    "mode": "Bounty",
+                    "map": "Snake Prairie"
+                },
+                {
+                    "mode": "Heist",
+                    "map": "Hot Potato"
+                }
+            ],
+            "resultado": null,
+            "ganador": null
+        }
+    },
+    "match_counter": 6,
+    "team_id_counter": 1,
+    "user_teams": {
+        "1410937030359384085": "wwww"
+    }
+}
